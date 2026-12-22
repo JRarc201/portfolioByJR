@@ -72,3 +72,4 @@ mode.addEventListener('click', () => {
     localStorage.setItem('theme', 'light');
   }
 });
+
